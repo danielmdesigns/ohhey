@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OhHey! | Need a designer?</title>
+  <meta name="description" content="Websites, apps and brands for businesses that want to look the part. Start with a $99 Checkup, or keep a designer on call. By Daniel Maldonado, San Antonio, Texas.">
+  <link rel="canonical" href="https://ohhey.design/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ohhey.design/">
+  <meta property="og:title" content="OhHey! | Need a designer?">
+  <meta property="og:description" content="Websites, apps and brands for businesses that want to look the part. Design help from $99.">
+  <meta property="og:image" content="https://ohhey.design/assets/gradients/ocean.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!--
+    LINKS TO SWAP BEFORE LAUNCH (search for data-todo):
+    - booking : Cal.com intro call link
+    - checkup : Stripe payment link, $99
+    - deepdive: Stripe payment link, $250
+  -->
+
+  <header class="site-header container">
+    <a href="#top" class="brand display" aria-label="OhHey!, home">OhHey!</a>
+
+    <nav class="nav-links" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <a class="btn btn--dark header-cta" href="#call"><span class="status-dot" aria-hidden="true"></span>Book a call</a>
+
+    <div class="menu-wrap">
+      <button type="button" class="squig" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">
+        <svg aria-hidden="true" width="28" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <g class="ln l1"><path class="w" d="M3 6c1.8-2.6 3.7-2.6 5.5 0s3.7 2.6 5.5 0 3.7-2.6 5.5 0 3.7 2.6 5.5 0"/><path class="s" d="M3 6H25"/></g>
+          <g class="ln l2"><path class="w" d="M3 12c1.8-2.6 3.7-2.6 5.5 0s3.7 2.6 5.5 0 3.7-2.6 5.5 0 3.7 2.6 5.5 0"/><path class="s" d="M3 12H25"/></g>
+          <g class="ln l3"><path class="w" d="M3 18c1.8-2.6 3.7-2.6 5.5 0s3.7 2.6 5.5 0 3.7-2.6 5.5 0 3.7 2.6 5.5 0"/><path class="s" d="M3 18H25"/></g>
+        </svg>
+      </button>
+      <nav id="site-menu" class="menu" aria-label="Menu">
+        <a href="#work">Work</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn--dark" href="#call"><span class="status-dot" aria-hidden="true"></span>Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section id="top" class="hero g g-ocean container">
+      <div>
+        <span class="badge"><span class="live" aria-hidden="true"></span>Design help from $99</span>
+        <h1 class="display">Oh hey! Need a designer?</h1>
+        <p>I’m Daniel. I design websites, apps and brands for businesses that want to look the part. Start with a $99 Checkup, or keep me on call for whatever comes next.</p>
+        <div class="hero-actions">
+          <a class="btn btn--light btn--lg" href="#pricing">Start with a Checkup <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost btn--lg" href="#call">Book a free call</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <section class="marquee" aria-label="What I help with">
+      <ul class="track">
+        <li class="chip" style="--c:#FFB43A"><i aria-hidden="true"></i>Social graphics</li>
+        <li class="chip" style="--c:#2336FF"><i aria-hidden="true"></i>Web design</li>
+        <li class="chip" style="--c:#E3306E"><i aria-hidden="true"></i>Landing pages</li>
+        <li class="chip" style="--c:#B5F25A"><i aria-hidden="true"></i>Mobile apps</li>
+        <li class="chip" style="--c:#FF5A1F"><i aria-hidden="true"></i>Google Business Profile</li>
+        <li class="chip" style="--c:#C76BFF"><i aria-hidden="true"></i>Branding</li>
+        <li class="chip" style="--c:#1DB7A6"><i aria-hidden="true"></i>Design strategy</li>
+        <li class="chip" style="--c:#FF4F93"><i aria-hidden="true"></i>Fixes and redesigns</li>
+        <!-- duplicate set for a seamless loop -->
+        <li class="chip" style="--c:#FFB43A" aria-hidden="true"><i></i>Social graphics</li>
+        <li class="chip" style="--c:#2336FF" aria-hidden="true"><i></i>Web design</li>
+        <li class="chip" style="--c:#E3306E" aria-hidden="true"><i></i>Landing pages</li>
+        <li class="chip" style="--c:#B5F25A" aria-hidden="true"><i></i>Mobile apps</li>
+        <li class="chip" style="--c:#FF5A1F" aria-hidden="true"><i></i>Google Business Profile</li>
+        <li class="chip" style="--c:#C76BFF" aria-hidden="true"><i></i>Branding</li>
+        <li class="chip" style="--c:#1DB7A6" aria-hidden="true"><i></i>Design strategy</li>
+        <li class="chip" style="--c:#FF4F93" aria-hidden="true"><i></i>Fixes and redesigns</li>
+      </ul>
+    </section>
+
+    <!-- Meet Daniel -->
+    <section id="about" class="section meet" aria-labelledby="about-title">
+      <div class="meet-photo">
+        <span class="g g-dusk" aria-hidden="true"></span>
+        <img src="assets/daniel.jpg" alt="Daniel Maldonado, the designer behind OhHey!" width="1000" height="1333">
+      </div>
+      <div>
+        <p class="eyebrow">Meet your designer</p>
+        <h2 id="about-title" class="display">Hey, I’m Daniel.</h2>
+        <p class="body">I’m a lead product designer with 15+ years of experience making websites, apps and software easier to use. I’ve designed for big tech companies and for the shop down the street.</p>
+        <p class="body">I came up in the DIY punk scene making flyers and merch, and I still care about the same thing: making stuff people actually want to look at and use. OhHey! is how I help businesses get there, without the agency price tag.</p>
+        <ul class="tags">
+          <li>Lead product designer</li>
+          <li>Enterprise software to local shops</li>
+          <li>San Antonio, Texas</li>
+        </ul>
+        <a class="btn btn--dark btn--md" href="#call">Say hello <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="section" aria-labelledby="work-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2 id="work-title" class="section-title display">Websites, apps, brands and more.</h2>
+        </div>
+        <a class="btn btn--light work-link" href="https://danielmdesigns.com/">Full portfolio <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <div class="work-grid">
+        <article class="tile lift">
+          <img src="assets/work/iron-rite.jpg" alt="The Iron Rite Tattoo website" loading="lazy" width="1024" height="768">
+          <div class="tile-meta"><h3 class="display">Iron Rite Tattoo</h3><span>Website</span></div>
+        </article>
+        <article class="tile lift">
+          <img src="assets/work/hop-group-chat.jpg" alt="Group chat screens for the hOp app" loading="lazy" width="1024" height="768">
+          <div class="tile-meta"><h3 class="display">hOp Group Chat</h3><span>App design</span></div>
+        </article>
+        <article class="tile lift">
+          <img src="assets/work/rpc.jpg" alt="Logo for the Reproductive Psychiatry Clinic of Austin" loading="lazy" width="1200" height="900">
+          <div class="tile-meta"><h3 class="display">RPC of Austin</h3><span>Brand identity</span></div>
+        </article>
+        <article class="tile lift">
+          <img src="assets/work/matt-cearley.jpg" alt="The Matt Cearley and the Rowdy Few band website" loading="lazy" width="1024" height="768">
+          <div class="tile-meta"><h3 class="display">Matt Cearley</h3><span>Website</span></div>
+        </article>
+        <article class="tile lift">
+          <img src="assets/work/rackspace.jpg" alt="Server screens for the Rackspace mobile app" loading="lazy" width="1024" height="768">
+          <div class="tile-meta"><h3 class="display">Rackspace</h3><span>App design</span></div>
+        </article>
+        <article class="tile lift">
+          <img src="assets/work/dsgns.jpg" alt="DSGNS social media campaign on Instagram" loading="lazy" width="1024" height="768">
+          <div class="tile-meta"><h3 class="display">DSGNS</h3><span>Social graphics</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="kind-words" class="section" aria-label="Testimonials">
+      <div class="quotes" data-carousel>
+        <span class="orb g g-neon" aria-hidden="true"></span>
+        <p class="eyebrow">Kind words</p>
+
+        <div aria-live="polite">
+          <figure class="quote" data-slide>
+            <svg width="56" height="44" viewBox="0 0 56 44" aria-hidden="true"><path d="M0 44V26C0 11 8 2 22 0l2 7c-8 2-12 7-12 14h10v23zm32 0V26C32 11 40 2 54 0l2 7c-8 2-12 7-12 14h10v23z" fill="#2336FF"/></svg>
+            <blockquote class="display">“Daniel is one of the best hires I’ve ever made… churning out designs at an incredible pace.”</blockquote>
+            <figcaption><span class="avatar g g-sun" aria-hidden="true">JP</span><span class="who"><strong>Jeff P.</strong><span>hOp</span></span></figcaption>
+          </figure>
+          <figure class="quote" data-slide hidden>
+            <svg width="56" height="44" viewBox="0 0 56 44" aria-hidden="true"><path d="M0 44V26C0 11 8 2 22 0l2 7c-8 2-12 7-12 14h10v23zm32 0V26C32 11 40 2 54 0l2 7c-8 2-12 7-12 14h10v23z" fill="#2336FF"/></svg>
+            <blockquote class="display">“HUGE kudos to Daniel for all his help, vision, and execution on the site.”</blockquote>
+            <figcaption><span class="avatar g g-berry" aria-hidden="true">JF</span><span class="who"><strong>Jill F.</strong><span>Just Jill Bakery</span></span></figcaption>
+          </figure>
+          <figure class="quote" data-slide hidden>
+            <svg width="56" height="44" viewBox="0 0 56 44" aria-hidden="true"><path d="M0 44V26C0 11 8 2 22 0l2 7c-8 2-12 7-12 14h10v23zm32 0V26C32 11 40 2 54 0l2 7c-8 2-12 7-12 14h10v23z" fill="#2336FF"/></svg>
+            <blockquote class="display">“He can quickly turn feedback into improvements and the finished product is always on time, beautiful, user friendly, and functional.”</blockquote>
+            <figcaption><span class="avatar g g-dusk" aria-hidden="true">AC</span><span class="who"><strong>Alessandra C.</strong><span>eCommission</span></span></figcaption>
+          </figure>
+          <figure class="quote" data-slide hidden>
+            <svg width="56" height="44" viewBox="0 0 56 44" aria-hidden="true"><path d="M0 44V26C0 11 8 2 22 0l2 7c-8 2-12 7-12 14h10v23zm32 0V26C32 11 40 2 54 0l2 7c-8 2-12 7-12 14h10v23z" fill="#2336FF"/></svg>
+            <blockquote class="display">“Daniel came to our meeting super prepared with exactly the info we needed, organized and clean. Made a messy task SUPER streamlined.”</blockquote>
+            <figcaption><span class="avatar g g-emerald" aria-hidden="true">BR</span><span class="who"><strong>Bart R.</strong><span>Rackspace</span></span></figcaption>
+          </figure>
+          <figure class="quote" data-slide hidden>
+            <svg width="56" height="44" viewBox="0 0 56 44" aria-hidden="true"><path d="M0 44V26C0 11 8 2 22 0l2 7c-8 2-12 7-12 14h10v23zm32 0V26C32 11 40 2 54 0l2 7c-8 2-12 7-12 14h10v23z" fill="#2336FF"/></svg>
+            <blockquote class="display">“Daniel continually impresses me, such a bad ass.”</blockquote>
+            <figcaption><span class="avatar g g-ember" aria-hidden="true">MR</span><span class="who"><strong>Mae R.</strong><span>hOp</span></span></figcaption>
+          </figure>
+          <figure class="quote" data-slide hidden>
+            <svg width="56" height="44" viewBox="0 0 56 44" aria-hidden="true"><path d="M0 44V26C0 11 8 2 22 0l2 7c-8 2-12 7-12 14h10v23zm32 0V26C32 11 40 2 54 0l2 7c-8 2-12 7-12 14h10v23z" fill="#2336FF"/></svg>
+            <blockquote class="display">“You were always available to connect and patiently clear my doubts. It made a meaningful difference.”</blockquote>
+            <figcaption><span class="avatar g g-ocean" aria-hidden="true">ST</span><span class="who"><strong>Sudeepa T.</strong><span>Software Engineer</span></span></figcaption>
+          </figure>
+        </div>
+
+        <div class="quote-controls">
+          <div class="dots" data-dots></div>
+          <div class="arrows">
+            <button type="button" class="arrow-btn" data-prev aria-label="Previous testimonial"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5"/></svg></button>
+            <button type="button" class="arrow-btn" data-next aria-label="Next testimonial"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="section" aria-labelledby="how-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title" class="section-title display">Good things start with a hello.</h2>
+        </div>
+      </div>
+      <ol class="steps" role="list">
+        <li class="step step--light lift">
+          <div class="request" aria-hidden="true">
+            <p class="label">New request</p>
+            <p class="hey display">Oh hey!</p>
+            <div class="lines">
+              <span>yourbusiness.com</span>
+              <hr>
+              <span>“Can you take a look at our site?”</span>
+            </div>
+            <span class="send">Send it over <span>→</span></span>
+          </div>
+          <div class="step-copy">
+            <h3 class="display">Send your link</h3>
+            <p>Your website, app or brand. A link, a screenshot or a few words is plenty.</p>
+          </div>
+        </li>
+
+        <li class="step step--grad g g-neon lift">
+          <div class="stack" aria-hidden="true">
+            <div class="video">
+              <div class="screen"><span class="play"><svg width="18" height="18" viewBox="0 0 20 20"><path d="M6 3.5l11 6.5-11 6.5z" fill="#151219"/></svg></span></div>
+              <div class="bar"><span>Your video walkthrough</span><span class="progress"></span></div>
+            </div>
+            <div class="fix fix--1"><b>1</b>Make the phone number tappable</div>
+            <div class="fix fix--2"><b>2</b>Shorten the contact form</div>
+          </div>
+          <div class="step-copy">
+            <h3 class="display">Get your Checkup</h3>
+            <p>A personal video walkthrough with your top fixes, ranked. Usually in a day or two.</p>
+          </div>
+        </li>
+
+        <li class="step step--dark lift">
+          <div class="ba" aria-hidden="true">
+            <div class="ba-before">
+              <p class="label">Before</p>
+              <span class="bar" style="width:80%"></span>
+              <span class="bar" style="width:95%"></span>
+              <span class="bar" style="width:60%"></span>
+              <span class="bar" style="width:88%"></span>
+            </div>
+            <div class="ba-after">
+              <p class="label">After</p>
+              <span class="bar"></span>
+              <span class="bar"></span>
+              <span class="cta">Book now</span>
+            </div>
+            <ul class="ba-list">
+              <li><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#B5F25A"/><path d="M5 9.3l2.6 2.5L13 6.5" stroke="#151219" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Tappable phone number</li>
+              <li><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#B5F25A"/><path d="M5 9.3l2.6 2.5L13 6.5" stroke="#151219" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Shorter contact form</li>
+              <li class="todo"><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="8" fill="none" stroke="#FFFFFF" stroke-width="1.5"/></svg>Hours up front</li>
+            </ul>
+          </div>
+          <div class="step-copy">
+            <h3 class="display">Fix it, or have me do it</h3>
+            <p>Run with the list yourself, or keep me on call and I’ll handle it.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section" aria-labelledby="pricing-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title" class="section-title display">Start small. Stick around.</h2>
+        </div>
+        <p class="lede">Flat prices, no surprises. Start with a Checkup to see what’s working and what isn’t. Keep me on call when you’re ready for more.</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan plan--light lift">
+          <div class="plan-top">
+            <p class="plan-kicker">Quick review</p>
+            <span class="plan-tag plan-tag--yellow">Start here</span>
+          </div>
+          <h3 class="display">The Checkup</h3>
+          <p class="price display">$99</p>
+          <p class="plan-desc">A quick, honest look at your website, app or brand, sent as a personal video.</p>
+          <ul>
+            <li>Personal video walkthrough</li>
+            <li>What’s working and what’s getting in the way</li>
+            <li>Your top fixes, ranked by impact</li>
+            <li>Websites, apps or brands</li>
+          </ul>
+          <a class="btn btn--dark btn--block" href="#" data-todo="checkup">Get a Checkup <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="plan plan--grad g g-dusk lift">
+          <div class="plan-top">
+            <p class="plan-kicker">Full review</p>
+            <span class="plan-tag plan-tag--white">Best value</span>
+          </div>
+          <h3 class="display">The Deep Dive</h3>
+          <p class="price display">$250</p>
+          <p class="plan-desc">Everything in The Checkup, plus a page-by-page review and a plan you can act on.</p>
+          <ul>
+            <li>Everything in The Checkup</li>
+            <li>Page-by-page or screen-by-screen review</li>
+            <li>Speed, forms, trust and accessibility</li>
+            <li>A written action plan, in priority order</li>
+          </ul>
+          <a class="btn btn--light btn--block" href="#" data-todo="deepdive">Get a Deep Dive <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="plan plan--dark lift">
+          <div class="plan-top">
+            <p class="plan-kicker">Monthly design service</p>
+          </div>
+          <h3 class="display">Design on Call</h3>
+          <p class="price display">$500<small>/month</small></p>
+          <p class="plan-desc">Your go-to designer for a flat monthly price. Send requests as they come up.</p>
+          <ul>
+            <li>Websites, apps, brand and graphics</li>
+            <li>Unlimited requests</li>
+            <li>Most done in 24 to 48 hours</li>
+            <li>Pause or cancel anytime</li>
+          </ul>
+          <a class="btn btn--lime btn--block" href="#" data-todo="booking">Book a call <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+      </div>
+
+      <div class="custom">
+        <div>
+          <h3 class="display">Got something bigger in mind?</h3>
+          <p>A new website, app, brand or full product. I’ll scope it with you and give you a price up front. If it needs building, I’ll help you find a developer or put a team together.</p>
+        </div>
+        <a class="btn btn--dark btn--md" href="#" data-todo="booking">Let’s talk <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- Closer -->
+    <section id="call" class="closer g g-flow" aria-labelledby="call-title">
+      <div class="closer-grid">
+        <div>
+          <span class="talk"><img src="assets/daniel.jpg" alt="" width="40" height="40">You’ll talk to me, not a sales team</span>
+          <h2 id="call-title" class="display">Let’s make<br>it better.</h2>
+          <p>Book a free 15-minute call. No pitch, no pressure. Just tell me what you’re working on.</p>
+        </div>
+        <div class="closer-actions">
+          <a class="btn btn--light" href="#" data-todo="booking">Book a free call <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="email-card" href="mailto:hello@ohhey.design">
+            <span><strong>Prefer to email?</strong><span>hello@ohhey.design</span></span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="display">Questions?</h2>
+      <ul data-faq>
+        <li class="is-open" style="--chip:#FFD84D"><h3><button type="button" aria-expanded="true" aria-controls="faq-1"><span class="q">What kind of design can I ask for?</span><span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="#151219" stroke-width="2" stroke-linecap="round"/></svg></span></button></h3>
+          <div class="answer" id="faq-1"><div><p>Pretty much anything with pixels: websites, landing pages, apps, logos, social graphics, or a second opinion on what you already have. If you’re not sure it fits, book a call and just ask.</p></div></div></li>
+        <li style="--chip:#9FD2FF"><h3><button type="button" aria-expanded="false" aria-controls="faq-2"><span class="q">Do I need a whole new website?</span><span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="#151219" stroke-width="2" stroke-linecap="round"/></svg></span></button></h3>
+          <div class="answer" id="faq-2"><div><p>Probably not! A lot of websites just need a little attention, not a complete overhaul. If a redesign makes sense, I’ll explain why.</p></div></div></li>
+        <li style="--chip:#FF9DD6"><h3><button type="button" aria-expanded="false" aria-controls="faq-3"><span class="q">What’s The Checkup?</span><span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="#151219" stroke-width="2" stroke-linecap="round"/></svg></span></button></h3>
+          <div class="answer" id="faq-3"><div><p>Think of it as a professional second opinion. I’ll look at your website, app or brand, flag what’s getting in the way, and send you a video walkthrough with your top fixes, ranked. It’s the easiest way to see what working together is like.</p></div></div></li>
+        <li style="--chip:#B5F25A"><h3><button type="button" aria-expanded="false" aria-controls="faq-4"><span class="q">How does Design on Call work?</span><span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="#151219" stroke-width="2" stroke-linecap="round"/></svg></span></button></h3>
+          <div class="answer" id="faq-4"><div><p>You get me as your go-to designer for a flat monthly price. Send requests as they come up, from site updates to graphics to new screens, and I’ll knock them out one by one. Pause anytime.</p></div></div></li>
+        <li style="--chip:#FFB43A"><h3><button type="button" aria-expanded="false" aria-controls="faq-5"><span class="q">What do you need from me?</span><span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="#151219" stroke-width="2" stroke-linecap="round"/></svg></span></button></h3>
+          <div class="answer" id="faq-5"><div><p>A link, a screenshot, or a few sentences about your business and what you need. No brief required, and no passwords needed.</p></div></div></li>
+        <li style="--chip:#C76BFF"><h3><button type="button" aria-expanded="false" aria-controls="faq-6"><span class="q">How long does it take?</span><span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="#151219" stroke-width="2" stroke-linecap="round"/></svg></span></button></h3>
+          <div class="answer" id="faq-6"><div><p>On average, most requests are completed within 24 to 48 hours. However, more complex requests can take longer.</p></div></div></li>
+        <li style="--chip:#FFD84D"><h3><button type="button" aria-expanded="false" aria-controls="faq-7"><span class="q">Are there any refunds?</span><span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="#151219" stroke-width="2" stroke-linecap="round"/></svg></span></button></h3>
+          <div class="answer" id="faq-7"><div><p>Due to the custom nature of this work, refunds are only available within the first week of service, and only for work that hasn’t been delivered yet. Completed work isn’t eligible for a refund.</p></div></div></li>
+        <li style="--chip:#9FD2FF"><h3><button type="button" aria-expanded="false" aria-controls="faq-8"><span class="q">What if my project is bigger?</span><span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="#151219" stroke-width="2" stroke-linecap="round"/></svg></span></button></h3>
+          <div class="answer" id="faq-8"><div><p>Bigger projects like a new site, app or brand get a custom quote. We’ll scope it together on a quick call, and you’ll know the price before anything starts. I focus on design, and if your project needs building, I’ll help you find a developer or put a team together.</p></div></div></li>
+        <li style="--chip:#FF9DD6"><h3><button type="button" aria-expanded="false" aria-controls="faq-9"><span class="q">Is this automated?</span><span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="#151219" stroke-width="2" stroke-linecap="round"/></svg></span></button></h3>
+          <div class="answer" id="faq-9"><div><p>Nope. Everything is designed by me. You’re getting actual design expertise, not a template or something generated by software.</p></div></div></li>
+        <li style="--chip:#B5F25A"><h3><button type="button" aria-expanded="false" aria-controls="faq-10"><span class="q">Who will I be working with?</span><span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="#151219" stroke-width="2" stroke-linecap="round"/></svg></span></button></h3>
+          <div class="answer" id="faq-10"><div><p>Me! No account managers, no handoffs. You’ll work directly with me from start to finish.</p></div></div></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span data-year>2026</span> OhHey! · San Antonio, Texas</span>
+    <nav aria-label="Elsewhere">
+      <a href="https://danielmdesigns.com/">Portfolio</a>
+      <a href="https://www.linkedin.com/in/danielwmaldonado/">LinkedIn</a>
+      <a href="https://dribbble.com/danielmdesigns/">Dribbble</a>
+      <a href="https://www.behance.net/danielmdesigns">Béhance</a>
+      <a href="mailto:hello@ohhey.design">Email</a>
+    </nav>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

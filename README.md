@@ -18,10 +18,8 @@ CNAME        custom domain for GitHub Pages
 
 Drop the image(s) in `assets/portfolio/` and add one line to the `WORK` list at the top of `work.js`.
 
-## Before launch
+## Links
 
-Search `index.html` for `data-todo` and swap the `#` placeholders:
-
-- `booking`: done (https://calendly.com/ohheydesign/intro)
-- `checkup`: Stripe payment link ($99)
-- `deepdive`: Stripe payment link ($250)
+- Intro call (Book a free call buttons): https://calendly.com/ohheydesign/intro
+- Request form (Checkup, Deep Dive, Design on Call, custom strip, Say hello): Google Form with the plan preselected through `entry.1543016462`. If you rename a plan option in the form, update that button's link in `index.html` so the preselect still matches.
+- Payment: sent by hand (Stripe payment link or invoice) after confirming the request.

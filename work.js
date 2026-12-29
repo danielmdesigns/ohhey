@@ -34,6 +34,7 @@ const WORK = [
   { client: 'rideshare', title: 'Rideshare Driver App', tag: 'App design', cat: 'app', thumb: 'assets/portfolio/rideshare-app-thumb.jpg', full: 'assets/portfolio/rideshare-app.jpg', w: 900, h: 506 },
   { client: 'rackspace', title: 'Rackspace Servers', tag: 'App design', cat: 'app', thumb: 'assets/work/rackspace.jpg', full: 'assets/work/rackspace.jpg', w: 1024, h: 768 },
   { client: 'ecommission', title: 'eCommission', tag: 'Email + blog', cat: 'marketing', thumb: 'assets/portfolio/ecommission-email-blog-thumb.jpg', full: 'assets/portfolio/ecommission-email-blog.jpg', w: 900, h: 1383 },
+  { client: 'hop', title: 'hOp Communities', tag: 'Web app', cat: 'website', thumb: 'assets/portfolio/hop-community-thumb.jpg', full: 'assets/portfolio/hop-community.jpg', w: 900, h: 818 },
 ];
 
 (() => {

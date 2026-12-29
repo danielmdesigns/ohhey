@@ -17,6 +17,7 @@ const WORK = [
   { client: 'fosterangels', title: 'Foster Angels', tag: 'Marketing', cat: 'marketing', thumb: 'assets/portfolio/foster-angels-instagram-thumb.jpg', full: 'assets/portfolio/foster-angels-instagram.jpg', w: 900, h: 900 },
   { client: 'ecommission', title: 'eCommission', tag: 'Marketing', cat: 'marketing', thumb: 'assets/portfolio/ecommission-facebook-live-thumb.jpg', full: 'assets/portfolio/ecommission-facebook-live.jpg', w: 900, h: 506 },
   { client: 'towneclub', title: 'Towne Club Windermere', tag: 'Website', cat: 'website', thumb: 'assets/portfolio/towne-club-website-thumb.jpg', full: 'assets/portfolio/towne-club-website.jpg', w: 900, h: 1074 },
+  { client: 'ecommission', title: 'eCommission', tag: 'Marketing', cat: 'marketing', thumb: 'assets/portfolio/ecommission-web-banners-thumb.jpg', full: 'assets/portfolio/ecommission-web-banners.jpg', w: 850, h: 990 },
   { client: 'rackspace', title: 'Rackspace Design System', tag: 'Design system', cat: 'icons', thumb: 'assets/portfolio/rackspace-design-system-thumb.jpg', full: 'assets/portfolio/rackspace-design-system.jpg', w: 900, h: 675 },
   { client: 'ironrite', title: 'Iron Rite Tattoo', tag: 'Website', cat: 'website', thumb: 'assets/portfolio/iron-rite-website-thumb.jpg', full: 'assets/portfolio/iron-rite-website.jpg', w: 900, h: 1513 },
   { client: 'rackspace', title: 'Rackspace Login', tag: 'Website', cat: 'website', thumb: 'assets/portfolio/rackspace-login-thumb.jpg', full: 'assets/portfolio/rackspace-login.jpg', w: 691, h: 467 },
@@ -40,7 +41,6 @@ const WORK = [
   { client: 'rideshare', title: 'Rideshare Driver App', tag: 'App', cat: 'app', thumb: 'assets/portfolio/rideshare-app-thumb.jpg', full: 'assets/portfolio/rideshare-app.jpg', w: 900, h: 506 },
   { client: 'rackspace', title: 'Rackspace Servers', tag: 'App', cat: 'app', thumb: 'assets/work/rackspace.jpg', full: 'assets/work/rackspace.jpg', w: 1024, h: 768 },
   { client: 'ecommission', title: 'eCommission', tag: 'Marketing', cat: 'marketing', thumb: 'assets/portfolio/ecommission-email-blog-thumb.jpg', full: 'assets/portfolio/ecommission-email-blog.jpg', w: 900, h: 1383 },
-  { client: 'hop', title: 'hOp Communities', tag: 'Website', cat: 'website', thumb: 'assets/portfolio/hop-community-thumb.jpg', full: 'assets/portfolio/hop-community.jpg', w: 900, h: 818 },
 ];
 
 (() => {

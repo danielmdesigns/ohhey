@@ -22,6 +22,6 @@ Drop the image(s) in `assets/portfolio/` and add one line to the `WORK` list at 
 
 Search `index.html` for `data-todo` and swap the `#` placeholders:
 
-- `booking`: Cal.com intro call link
+- `booking`: done (https://calendly.com/ohheydesign/intro)
 - `checkup`: Stripe payment link ($99)
 - `deepdive`: Stripe payment link ($250)

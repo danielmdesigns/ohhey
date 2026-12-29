@@ -227,7 +227,7 @@ ul, ol { padding: 0; list-style: none; }
 .badge .live { width: 10px; height: 10px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 4px rgba(181, 242, 90, .25); }
 .hero h1 {
   max-width: 11ch;
-  margin: 32px auto 0;
+  margin: 0 auto;
   font-size: clamp(56px, 9vw, 140px);
   font-weight: 600;
   line-height: .9;

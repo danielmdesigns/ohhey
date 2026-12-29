@@ -517,9 +517,9 @@ ul, ol { padding: 0; list-style: none; }
   font: inherit; text-align: left; cursor: zoom-in;
 }
 .piece img { width: 100%; height: auto; border-radius: 20px; background: #EEE9E4; }
-.piece-meta { padding: 0 8px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.piece-meta { padding: 0 8px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; }
 .piece-meta .display { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; }
-.piece-meta span:last-child { flex: none; font-size: 14px; font-weight: 500; color: var(--muted); }
+.piece-meta span:last-child { font-size: 14px; font-weight: 500; color: var(--muted); }
 
 /* Lightbox */
 body.lb-open { overflow: hidden; }

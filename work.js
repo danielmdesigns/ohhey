@@ -176,3 +176,22 @@ const WORK = [
   layout(true);
   window.addEventListener('resize', () => layout(false));
 })();
+
+// Back home pill: visible after the intro scrolls away, hidden once the closer shows up.
+(() => {
+  const wrap = document.querySelector('[data-homepill]');
+  const intro = document.querySelector('.work-intro');
+  const closer = document.getElementById('call');
+  if (!wrap || !intro || !closer || !('IntersectionObserver' in window)) return;
+  const link = wrap.querySelector('a');
+  let introVisible = true, closerVisible = false;
+  const update = () => {
+    const show = !introVisible && !closerVisible;
+    wrap.classList.toggle('is-visible', show);
+    link.tabIndex = show ? 0 : -1;
+    if (show) link.removeAttribute('aria-hidden'); else link.setAttribute('aria-hidden', 'true');
+  };
+  new IntersectionObserver(([e]) => { introVisible = e.isIntersecting; update(); }).observe(intro);
+  new IntersectionObserver(([e]) => { closerVisible = e.isIntersecting; update(); }).observe(closer);
+  update();
+})();

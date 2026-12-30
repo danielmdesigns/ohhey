@@ -574,14 +574,3 @@ body.lb-open .homepill-wrap .homepill { pointer-events: none; }
 @media (max-width: 640px) { .homepill-wrap { bottom: 24px; } }
 @media (prefers-reduced-motion: reduce) { .homepill-wrap, .homepill { transition: none; } }
 
-/* Calendly popup: wide enough for Calendly's side-by-side layout, tall enough to skip the inner scrollbar */
-.calendly-overlay .calendly-popup {
-  width: min(1100px, calc(100vw - 64px));
-  min-width: 0;
-  max-width: none;
-  height: min(760px, calc(100vh - 96px));
-  max-height: none;
-}
-@media (max-width: 975px) {
-  .calendly-overlay .calendly-popup { width: 100%; height: auto; }
-}

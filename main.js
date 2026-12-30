@@ -89,40 +89,6 @@
     a.addEventListener('click', (e) => e.preventDefault());
   });
 
-  // ---------- Calendly: open the intro call in a popup on the page ----------
-  // Calendly's script loads quietly after the page settles (or on hover/focus).
-  // If it isn't ready, or a visitor Cmd/Ctrl-clicks, the link opens in a new tab as before.
-  const calLinks = document.querySelectorAll('a[href^="https://calendly.com/"]');
-  if (calLinks.length) {
-    let calRequested = false;
-    const loadCalendly = () => {
-      if (calRequested) return;
-      calRequested = true;
-      const css = document.createElement('link');
-      css.rel = 'stylesheet';
-      css.href = 'https://assets.calendly.com/assets/external/widget.css';
-      document.head.appendChild(css);
-      const js = document.createElement('script');
-      js.src = 'https://assets.calendly.com/assets/external/widget.js';
-      js.async = true;
-      document.head.appendChild(js);
-    };
-    calLinks.forEach((a) => {
-      a.addEventListener('pointerenter', loadCalendly, { once: true });
-      a.addEventListener('focus', loadCalendly, { once: true });
-      a.addEventListener('click', (e) => {
-        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-        if (!window.Calendly || typeof window.Calendly.initPopupWidget !== 'function') return;
-        e.preventDefault();
-        const menu = document.querySelector('.squig[aria-expanded="true"]');
-        if (menu) menu.click();
-        window.Calendly.initPopupWidget({ url: a.href });
-      });
-    });
-    const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 1500));
-    window.addEventListener('load', () => idle(loadCalendly));
-  }
-
   // ---------- Footer year ----------
   const year = document.querySelector('[data-year]');
   if (year) year.textContent = new Date().getFullYear();
